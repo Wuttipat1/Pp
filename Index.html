@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT12267 - Movie Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <style>
+        [span_1](start_span)/* ส่วนที่ 1: การสร้าง Banner[span_1](end_span) */
+        .hero-banner {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=2059&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        [span_2](start_span)/* ส่วนที่ 4: Footer สีเข้ม[span_2](end_span) */
+        footer {
+            background-color: #111;
+            color: #ccc;
+            padding: 30px 0;
+        }
+        .social-icons a {
+            font-size: 1.8rem;
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+        .social-icons a:hover {
+            color: #0d6efd;
+        }
+        
+        /* ระยะห่างของแต่ละ Section */
+        section { padding: 60px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="https://www.spu.ac.th/informatics/files/2023/04/logo-sit.png" alt="Logo" style="height: 45px;">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#movieNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="movieNavbar">
+                <ul class="navbar-nav ms-auto"> <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ล้วงลับเวทีลวง</a></li>
+                            <li><a class="dropdown-item" href="#">เซลล์ขยันพันธุ์เดือด</a></li>
+                            <li><a class="dropdown-item" href="#">Gundam Seed Freedom Special Edition</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">เกี่ยวกับเรา</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">ติดต่อเรา</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-banner">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3">สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+            <p class="fs-5 text-light-50">ศูนย์รวมข้อมูลหนังและอนิเมะที่คุณชื่นชอบ</p>
+        </div>
+    </header>
+
+    <section class="container">
+        <h2 class="text-center mb-5">รายการภาพยนตร์</h2>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://placehold.co/400x550?text=Movie+1" class="card-img-top" alt="Movie 1">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">ล้วงลับเวทีลวง</h5>
+                        <button class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#detailModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://placehold.co/400x550?text=Movie+2" class="card-img-top" alt="Movie 2">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">เซลล์ขยันพันธุ์เดือด</h5>
+                        <button class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#detailModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm">
+                    <img src="https://placehold.co/400x550?text=Gundam" class="card-img-top" alt="Movie 3">
+                    <div class="card-body text-center">
+                        <h5 class="card-title fw-bold">Gundam Seed Freedom</h5>
+                        <button class="btn btn-primary mt-2" data-bs-toggle="modal" data-bs-target="#detailModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">เกี่ยวกับเรา</h2>
+                    <p class="text-muted">ยินดีต้อนรับสู่เว็บไซต์รีวิวภาพยนตร์ที่สร้างขึ้นเพื่อคอหนังโดยเฉพาะ เราตั้งใจที่จะมอบประสบการณ์การค้นหาข้อมูลภาพยนตร์ที่ง่ายและรวดเร็วที่สุด ด้วยเทคโนโลยีเว็บที่ทันสมัยจาก SPU SIT</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://placehold.co/600x350" class="img-fluid rounded shadow" alt="About">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="text-center mb-5">ติดต่อเรา</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form class="bg-white p-4 rounded shadow-sm">
+                    <div class="mb-3">
+                        <label class="form-label">ชื่อ-นามสกุล</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">อีเมล</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">ข้อความ</label>
+                        <textarea class="form-control" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-dark w-100">ส่งข้อมูล</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <div class="social-icons mb-4">
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-line"></i></a>
+            </div>
+            <p class="mb-0 small text-uppercase fw-light">2025 Movie By [6xxxxxxxx]</p>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="detailModal" tabindex="-1">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <div class="row">
+                        <div class="col-md-5">
+                            <img src="https://placehold.co/300x450" class="img-fluid rounded shadow-sm mb-3" alt="Poster">
+                        </div>
+                        <div class="col-md-7">
+                            <h3 class="fw-bold">Gundam Seed Freedom Special Edition</h3>
+                            <p class="text-muted mb-1"><strong>ผู้กำกับ:</strong> Mitsuo Fukuda</p>
+                            <p class="text-muted mb-3"><strong>นักแสดงนำ:</strong> Soichiro Hoshi, Rie Tanaka, Nanako Mori</p>
+                            <hr>
+                            <h6 class="fw-bold">เนื้อเรื่องย่อ:</h6>
+                            <p>เรื่องราวของนักสืบที่ต้องเผชิญหน้ากับองค์กรลับขนาดใหญ่เห็นเปิดโปงความลับของทวนกระแสการเมืองโลกในอนาคตอันใกล้...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
